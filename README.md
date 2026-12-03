@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.0.5` (2025-09-21)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 4,867 · **Forks**: 321 · **Open issues**: 595 · **Contributors**: 43
+- **Stars**: 4,868 · **Forks**: 321 · **Open issues**: 595 · **Contributors**: 43
 
 ## Totals (cumulative)
 
-- **Releases**: 102 · **Merged PRs**: 106 · **Open PRs**: 9 · **Closed issues**: 466 · **Open issues**: 129 · **Commits**: 3743
+- **Releases**: 102 · **Merged PRs**: 106 · **Open PRs**: 9 · **Closed issues**: 466 · **Open issues**: 129 · **Commits**: 3744
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 1 | 4 |
-| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 1 | 4 |
-| 90d | 2026-09-02 | 0 | 0 | 0 | 1 | 1 | 4 |
-| last180d | 2026-06-04 | 0 | 0 | 2 | 3 | 5 | 4 |
-| 360d | 2025-12-06 | 0 | 0 | 4 | 7 | 9 | 5 |
-| last720d | 2024-12-11 | 1 | 1 | 8 | 16 | 20 | 29 |
+| 30d | 2026-11-03 | 0 | 0 | 0 | 0 | 1 | 5 |
+| last60d | 2026-10-04 | 0 | 0 | 0 | 0 | 1 | 5 |
+| 90d | 2026-09-04 | 0 | 0 | 0 | 1 | 1 | 5 |
+| last180d | 2026-06-06 | 0 | 0 | 2 | 3 | 5 | 5 |
+| 360d | 2025-12-08 | 0 | 0 | 4 | 7 | 9 | 6 |
+| last720d | 2024-12-13 | 1 | 1 | 8 | 16 | 20 | 30 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for musikcube lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:31:56Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:23:04Z._
