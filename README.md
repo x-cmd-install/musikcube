@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,870 · **Forks**: 321 · **Open issues**: 596 · **Contributors**: 43
+- **Stars**: 4,871 · **Forks**: 322 · **Open issues**: 596 · **Contributors**: 43
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 1 | 0 | 2 | 5 |
-| last60d | 2026-10-06 | 0 | 0 | 1 | 0 | 2 | 5 |
-| 90d | 2026-09-06 | 0 | 0 | 1 | 1 | 2 | 5 |
-| last180d | 2026-06-08 | 0 | 0 | 3 | 3 | 5 | 5 |
-| 360d | 2025-12-10 | 0 | 0 | 5 | 9 | 8 | 6 |
-| last720d | 2024-12-15 | 1 | 1 | 9 | 18 | 18 | 30 |
+| 30d | 2026-11-06 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 1 | 0 | 2 | 0 |
+| 90d | 2026-09-07 | 0 | 0 | 1 | 1 | 2 | 0 |
+| last180d | 2026-06-09 | 0 | 0 | 3 | 3 | 5 | 0 |
+| 360d | 2025-12-11 | 0 | 0 | 5 | 9 | 8 | 0 |
+| last720d | 2024-12-16 | 1 | 1 | 9 | 18 | 18 | 30 |
 
 ## Release assets
 
@@ -87,6 +87,17 @@ Lowest-scoring checks:
 | [musikcube_3.0.5_win64.zip](https://github.com/clangen/musikcube/releases/download/3.0.5/musikcube_3.0.5_win64.zip) | 14.9 MiB | `native/win/x64` |
 | [musikdroid_3.0.3.apk](https://github.com/clangen/musikcube/releases/download/3.0.5/musikdroid_3.0.3.apk) | 10.7 MiB | `other` |
 
+## Distribution status
+
+Reported by **49** distros on [repology.org](https://repology.org/project/musikcube). **37** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.0.5` | ✅ latest |
+| Nix unstable | `3.0.5` | ✅ latest |
+| Void | `3.0.5` | ✅ latest |
+| Alpine edge | `3.0.5` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for musikcube lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `musikcube` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +107,4 @@ Install metadata for musikcube lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:56:28Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:51:06Z._
