@@ -26,12 +26,12 @@ Total: **360,154** lines of code across **1336** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.6 / 10**
+Overall score: **4.7 / 10**
 
 Lowest-scoring checks:
 
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (0/10) — Found 0/16 approved changesets -- score normalized to 0
+- **Code-Review** (1/10) — Found 3/19 approved changesets -- score normalized to 1
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 102 · **Merged PRs**: 109 · **Open PRs**: 6 · **Closed issues**: 488 · **Open issues**: 109 · **Commits**: 3750
+- **Releases**: 102 · **Merged PRs**: 109 · **Open PRs**: 6 · **Closed issues**: 491 · **Open issues**: 106 · **Commits**: 3750
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 1 | 0 | 1 | 2 | 6 |
-| last60d | 2026-10-22 | 0 | 1 | 0 | 1 | 2 | 6 |
-| 90d | 2026-09-22 | 0 | 1 | 0 | 1 | 2 | 6 |
-| last180d | 2026-06-24 | 0 | 1 | 2 | 4 | 4 | 6 |
-| 360d | 2025-12-26 | 0 | 1 | 4 | 10 | 8 | 7 |
-| last720d | 2024-12-31 | 1 | 4 | 6 | 19 | 18 | 36 |
+| 30d | 2026-11-22 | 0 | 1 | 0 | 1 | 2 | 6 |
+| last60d | 2026-10-23 | 0 | 1 | 0 | 1 | 2 | 6 |
+| 90d | 2026-09-23 | 0 | 1 | 0 | 1 | 2 | 6 |
+| last180d | 2026-06-25 | 0 | 1 | 2 | 4 | 4 | 6 |
+| 360d | 2025-12-27 | 0 | 1 | 4 | 10 | 8 | 7 |
+| last720d | 2025-01-01 | 1 | 4 | 6 | 20 | 17 | 36 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for musikcube lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:24:12Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:19:13Z._
