@@ -14,15 +14,15 @@ x install musikcube
 
 ## Code insight
 
-Total: **247,412** lines of code across **1337** files in the top 5 languages.
+Total: **250,083** lines of code across **1347** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 122,086 | 10,435 | 13,522 | 547 |
-| CHeader | 28,661 | 11,820 | 6,245 | 519 |
-| Rust | 23,221 | 533 | 1,048 | 79 |
-| ObjectiveCpp | 18,001 | 395 | 900 | 31 |
-| JavaScript | 17,443 | 824 | 1,474 | 161 |
+| Cpp | 122,927 | 10,476 | 13,582 | 550 |
+| CHeader | 29,018 | 11,838 | 6,290 | 525 |
+| Rust | 23,494 | 553 | 1,082 | 80 |
+| ObjectiveCpp | 19,128 | 417 | 958 | 31 |
+| JavaScript | 17,462 | 827 | 1,480 | 161 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `3.0.5` (2025-09-21)
-- **Last commit**: 2027-01-01
+- **Last commit**: 2027-01-02
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 4,879 · **Forks**: 322 · **Open issues**: 598 · **Contributors**: 44
+- **Stars**: 4,881 · **Forks**: 322 · **Open issues**: 598 · **Contributors**: 44
 
 ## Totals (cumulative)
 
-- **Releases**: 102 · **Merged PRs**: 110 · **Open PRs**: 2 · **Closed issues**: 497 · **Open issues**: 101 · **Commits**: 4576
+- **Releases**: 102 · **Merged PRs**: 110 · **Open PRs**: 2 · **Closed issues**: 497 · **Open issues**: 101 · **Commits**: 4595
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 2 | 0 | 2 | 1 | 326 |
-| last60d | 2026-11-02 | 0 | 2 | 0 | 3 | 1 | 831 |
-| 90d | 2026-10-03 | 0 | 2 | 0 | 3 | 1 | 831 |
-| last180d | 2026-07-05 | 0 | 2 | 1 | 6 | 2 | 831 |
-| 360d | 2026-01-06 | 0 | 2 | 1 | 11 | 7 | 832 |
-| last720d | 2025-01-11 | 1 | 5 | 2 | 24 | 14 | 862 |
+| 30d | 2026-12-03 | 0 | 2 | 0 | 2 | 1 | 345 |
+| last60d | 2026-11-03 | 0 | 2 | 0 | 3 | 1 | 850 |
+| 90d | 2026-10-04 | 0 | 2 | 0 | 3 | 1 | 850 |
+| last180d | 2026-07-06 | 0 | 2 | 1 | 6 | 2 | 850 |
+| 360d | 2026-01-07 | 0 | 2 | 1 | 11 | 7 | 851 |
+| last720d | 2025-01-12 | 1 | 5 | 2 | 24 | 14 | 881 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for musikcube lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:50:04Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:26:55Z._
